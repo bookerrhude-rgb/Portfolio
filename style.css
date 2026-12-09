@@ -1,0 +1,44 @@
+0
+body {
+    background-color: #6abef7;
+    font-family: Arial, sans-serif;
+    color: rgb(139, 125, 61);
+}
+header {
+    background-color: #1713f8;
+    color: white;
+}
+nav ul {
+  display: flex; 
+  flex-direction: row;
+  justify-content: flex-start;              
+  gap: 20px; 
+  list-style: none;                              
+  margin-top: 10px;
+  padding: 0;
+  margin-left:0;
+  
+  
+}
+nav a {
+    text-decoration: none;}
+.projects {
+    border: #c2c2c2 solid 2px;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}
+.formation {
+        border: #c2c2c2 solid 2px;
+        border-radius: 10px;
+        margin: 10px;
+        padding: 10px;
+    } 
+ nav a {
+        color:#fcfcfc;
+       display:flex
+    }
+h2 {
+  margin-bottom: 10px;
+}
+
