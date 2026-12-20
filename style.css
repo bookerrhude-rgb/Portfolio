@@ -1,44 +1,203 @@
-0
-body {
-    background-color: #6abef7;
-    font-family: Arial, sans-serif;
-    color: rgb(139, 125, 61);
-}
-header {
-    background-color: #1713f8;
-    color: white;
-}
-nav ul {
-  display: flex; 
-  flex-direction: row;
-  justify-content: flex-start;              
-  gap: 20px; 
-  list-style: none;                              
-  margin-top: 10px;
-  padding: 0;
-  margin-left:0;
-  
-  
-}
-nav a {
-    text-decoration: none;}
-.projects {
-    border: #c2c2c2 solid 2px;
-    border-radius: 10px;
-    margin: 10px;
-    padding: 10px;
-}
-.formation {
-        border: #c2c2c2 solid 2px;
-        border-radius: 10px;
-        margin: 10px;
-        padding: 10px;
-    } 
- nav a {
-        color:#fcfcfc;
-       display:flex
-    }
-h2 {
-  margin-bottom: 10px;
+
+* {
+    box-sizing: border-box;
 }
 
+body {
+    margin: 0;
+    background-color: #f5f8fc;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #343a40;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5eaf1;
+    box-shadow: 0 2px 12px rgba(28, 48, 74, 0.05);
+}
+
+.site-title {
+    margin: 0;
+    padding: 1.25rem 0;
+    color: #172b4d;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.navbar {
+    padding: 0;
+}
+
+.navbar .navbar-brand {
+    letter-spacing: 0.03em;
+}
+
+.navbar .nav-link {
+    padding: 0.9rem 1rem;
+    font-weight: 500;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 0.4rem;
+}
+
+
+main {
+    min-height: calc(100vh - 190px);
+}
+
+.intro-section {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+    background-color: #ffffff;
+    border: 1px solid #e8edf4;
+    border-radius: 1rem;
+    box-shadow: 0 0.5rem 1.5rem rgba(28, 48, 74, 0.08);
+}
+
+.section-title {
+    margin-bottom: 1rem;
+    color: #172b4d;
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.profile-photo {
+    display: block;
+    width: 190px;
+    height: 190px;
+    margin: 1.5rem auto;
+    object-fit: cover;
+    border: 5px solid #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.18), 0 0.5rem 1.5rem rgba(28, 48, 74, 0.08);
+}
+
+.intro-text {
+    max-width: 650px;
+    color: #5c6773;
+    font-size: 1.08rem;
+}
+
+.lien-projets .btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(13, 110, 253, 0.18);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lien-projets .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px rgba(13, 110, 253, 0.24);
+}
+
+
+.academic-section {
+    max-width: 900px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 1.5rem;
+    background-color: #ffffff;
+    border: 1px solid #e8edf4;
+    border-radius: 1rem;
+    box-shadow: 0 0.5rem 1.5rem rgba(28, 48, 74, 0.08);
+}
+
+.academic-section .table {
+    color: #343a40;
+}
+
+.academic-section th {
+    font-weight: 600;
+}
+
+
+.site-footer {
+    margin-top: 2rem;
+    padding: 1.4rem 0;
+    background-color: #172b4d;
+    color: #e8edf4;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+
+body.dark-mode {
+    background-color: #121826;
+    color: #e8edf4;
+}
+
+body.dark-mode header,
+body.dark-mode .intro-section,
+body.dark-mode .academic-section {
+    background-color: #1d2738;
+    border-color: #344156;
+}
+
+body.dark-mode .site-title,
+body.dark-mode .section-title {
+    color: #ffffff;
+}
+
+body.dark-mode .intro-text,
+body.dark-mode .academic-section .table {
+    color: #d5deeb;
+}
+
+body.dark-mode .table {
+    color: #e8edf4;
+    background-color: #1d2738;
+}
+
+body.dark-mode .table tbody tr:nth-of-type(odd) td {
+    color: #e8edf4;
+    background-color: #263348;
+}
+
+body.dark-mode .table tbody tr:nth-of-type(even) td {
+    color: #e8edf4;
+    background-color: #1d2738;
+}
+
+body.dark-mode .table-primary th {
+    color: #ffffff;
+    background-color: #0b4da2;
+}
+
+@media (max-width: 576px) {
+    .site-title {
+        padding: 1rem 0;
+        font-size: 1.5rem;
+    }
+
+    main.container {
+        padding-top: 2rem !important;
+        padding-bottom: 2rem !important;
+    }
+
+    .intro-section {
+        padding: 2rem 1rem;
+    }
+
+    .section-title {
+        font-size: 1.45rem;
+    }
+
+    .profile-photo {
+        width: 160px;
+        height: 160px;
+    }
+
+    .academic-section {
+        padding: 1rem;
+    }
+}
